@@ -1,0 +1,91 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+htmlbody {
+    height: 100%;
+    width: 100%;
+}
+
+.homepage {
+    height: 100vh;
+    width: 100%;
+}
+
+
+/* nav starts here */
+nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(84, 154, 216);
+    padding: 1rem 2rem;
+}
+
+nav .green h2 {
+    color: green;
+}
+
+nav .nav-links ul {
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    list-style: none;
+}
+
+nav li a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+nav li a:hover {
+    color: #06fd0a;
+}
+
+/* nav end here */
+
+
+/* hero section starts */
+.img{
+    background-image: url(nature.jpg);
+    background-size: cover;
+    height: 100%;
+}
+.hero {
+    
+    height: 50vh;
+    display: flex;
+    flex-direction: center;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+    margin-left: 30px;
+    
+}
+
+.hero .para {
+    width: 70%;
+
+    /* text-align: center; */
+
+    .para h1 {
+        margin-bottom: 1rem;
+    }
+}
+
+.hero .btn button{
+    background: green;
+    border: none;
+    outline: none;
+    padding: 1rem 2rem;
+    color: white;
+     font-weight: 600; 
+    border-radius: 10px;
+    position: absolute;
+    right: 30px;
+    bottom: 30px;
+}
